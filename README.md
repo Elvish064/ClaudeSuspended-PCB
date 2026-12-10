@@ -63,7 +63,7 @@
 
 ## 演示视频
 
-**Bilibili**：[Claude:Suspend! NFC卡片展示](https://www.bilibili.com/video/BV1HRkmzFEjg)
+**Bilibili**：[Claude:Suspend! NFC卡片展示](https://www.bilibili.com/video/BV1ijC7zqEBH)
 
 ## 致谢
 
